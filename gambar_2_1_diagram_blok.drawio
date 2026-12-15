@@ -1,0 +1,78 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="blok" name="Diagram Blok">
+    <mxGraphModel dx="1100" dy="400" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="360" math="1" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="sp" value="Setpoint&lt;br&gt;R(s)&lt;br&gt;[RPM]" style="text;html=1;align=center;verticalAlign=middle;fontSize=13;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="10" y="110" width="80" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="sum1" value="Σ" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fontSize=16;fillColor=#ffffff;strokeColor=#333333;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="120" y="120" width="40" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="pid" value="Kontroler PID&lt;br&gt;G&lt;sub&gt;c&lt;/sub&gt;(s)&lt;br&gt;(Arduino Uno)" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;fillColor=#dae8fc;strokeColor=#185FA5;strokeWidth=1.5;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="220" y="105" width="150" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="drv" value="Driver&lt;br&gt;MOSFET IRF520" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;fillColor=#fad9d5;strokeColor=#993C1D;strokeWidth=1.5;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="450" y="110" width="140" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="sum2" value="Σ" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fontSize=16;fillColor=#ffffff;strokeColor=#333333;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="650" y="120" width="40" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="dist" value="Gangguan beban D(s)" style="text;html=1;align=center;verticalAlign=middle;fontSize=13;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="595" y="15" width="150" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="plant" value="Plant Motor DC&lt;br&gt;\(G(s) = \dfrac{K}{\tau s + 1}\)" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;fillColor=#fad9d5;strokeColor=#993C1D;strokeWidth=1.5;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="750" y="100" width="160" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="dot" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#333333;strokeColor=#333333;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="957" y="137" width="6" height="6" as="geometry"/>
+        </mxCell>
+        <mxCell id="out" value="Kecepatan&lt;br&gt;C(s)&lt;br&gt;[RPM]" style="text;html=1;align=center;verticalAlign=middle;fontSize=13;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="1010" y="110" width="80" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="sens" value="Sensor Feedback H(s)&lt;br&gt;Optocoupler + piringan encoder" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;fillColor=#e1d5e7;strokeColor=#534AB7;strokeWidth=1.5;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="430" y="250" width="260" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="e1" value="" style="endArrow=block;endFill=1;html=1;fontSize=14;strokeColor=#333333;strokeWidth=1.5;labelPosition=center;verticalLabelPosition=top;align=right;verticalAlign=bottom;fontColor=#1a1a1a;" edge="1" parent="1" source="sp" target="sum1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="12" y="-10" as="offset"/></mxGeometry>
+        </mxCell>
+        <mxCell id="e2" value="E(s)" style="endArrow=block;endFill=1;html=1;fontSize=13;strokeColor=#333333;strokeWidth=1.5;verticalAlign=bottom;fontColor=#1a1a1a;" edge="1" parent="1" source="sum1" target="pid">
+          <mxGeometry relative="1" as="geometry"><mxPoint y="-5" as="offset"/></mxGeometry>
+        </mxCell>
+        <mxCell id="e3" value="U(s)&lt;br&gt;PWM" style="endArrow=block;endFill=1;html=1;fontSize=13;strokeColor=#333333;strokeWidth=1.5;verticalAlign=bottom;fontColor=#1a1a1a;" edge="1" parent="1" source="pid" target="drv">
+          <mxGeometry relative="1" as="geometry"><mxPoint y="-5" as="offset"/></mxGeometry>
+        </mxCell>
+        <mxCell id="e4" value="V(s)" style="endArrow=block;endFill=1;html=1;fontSize=13;strokeColor=#333333;strokeWidth=1.5;verticalAlign=bottom;fontColor=#1a1a1a;" edge="1" parent="1" source="drv" target="sum2">
+          <mxGeometry relative="1" as="geometry"><mxPoint y="-5" as="offset"/></mxGeometry>
+        </mxCell>
+        <mxCell id="e5" value="" style="endArrow=block;endFill=1;html=1;fontSize=16;strokeColor=#333333;strokeWidth=1.5;align=left;fontColor=#1a1a1a;" edge="1" parent="1" source="dist" target="sum2">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="12" y="25" as="offset"/></mxGeometry>
+        </mxCell>
+        <mxCell id="e6" style="endArrow=block;endFill=1;html=1;strokeColor=#333333;strokeWidth=1.5;fontColor=#1a1a1a;" edge="1" parent="1" source="sum2" target="plant">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e7" style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1.5;fontColor=#1a1a1a;" edge="1" parent="1" source="plant" target="dot">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e8" style="endArrow=block;endFill=1;html=1;strokeColor=#333333;strokeWidth=1.5;fontColor=#1a1a1a;" edge="1" parent="1" source="dot" target="out">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e9" style="endArrow=block;endFill=1;html=1;strokeColor=#333333;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;entryX=1;entryY=0.5;fontColor=#1a1a1a;" edge="1" parent="1" source="dot" target="sens">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="960" y="280"/></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" value="" style="endArrow=block;endFill=1;html=1;fontSize=16;strokeColor=#333333;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0;exitY=0.5;entryX=0.5;entryY=1;align=left;fontColor=#1a1a1a;" edge="1" parent="1" source="sens" target="sum1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="140" y="280"/></Array>
+            <mxPoint x="0" y="0" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t1" value="+" style="text;html=1;align=center;verticalAlign=middle;fontSize=16;fontColor=#1a1a1a;" vertex="1" parent="1"><mxGeometry x="100" y="108" width="20" height="20" as="geometry"/></mxCell>
+        <mxCell id="t2" value="−" style="text;html=1;align=center;verticalAlign=middle;fontSize=18;fontColor=#1a1a1a;" vertex="1" parent="1"><mxGeometry x="146" y="162" width="20" height="20" as="geometry"/></mxCell>
+        <mxCell id="t3" value="−" style="text;html=1;align=center;verticalAlign=middle;fontSize=18;fontColor=#1a1a1a;" vertex="1" parent="1"><mxGeometry x="676" y="98" width="20" height="20" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
