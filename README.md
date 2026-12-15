@@ -25,9 +25,11 @@ Tugas Besar Sistem Kendali dan Mekanika (ACK3AAB3) – BS1TK-48-REG-06
 ## Isi Repositori
 
 **Program**
-- `PID_Motor_Kelompok10_v2.ino` – program final (PID diskrit, Ta = 0,1 s)
+-- `program_awal_openloop.ino` – program awal uji open-loop (PWM manual, RPM dihitung per 0,5 s); dipakai untuk identifikasi motor (Tabel 2.1)
+-  `PID_Motor_Kelompok10_v2.ino` – program final (PID diskrit, Ta = 0,1 s)
 
 **Data uji (log Serial Monitor)**
+- - `tabel_2_1_identifikasi_openloop.txt` – identifikasi motor PWM 141–200 (Tabel 2.1), diambil dengan program awal
 - `openloop_duty_cycle.txt` – uji duty cycle 10–100 % (Subbab 3.2)
 - `openloop_pwm148_160.txt` – uji open-loop PWM 148 dan 160 (Subbab 3.3)
 - `v1.txt`, `v2.txt` – Variasi 1 (hanya P) dan Variasi 2 (Ki besar)
