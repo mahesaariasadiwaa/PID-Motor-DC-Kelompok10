@@ -1,4 +1,4 @@
-# Kendali Kecepatan Motor DC dengan PID Diskrit – Kelompok 10
+# Perancangan Kendali Kecepatan Motor DC Brushed Menggunakan PID Diskrit Berbasis Mikrokontroler Arduino Uno dengan Umpan Balik Sensor Optocoupler – Kelompok 10
 
 Tugas Besar Sistem Kendali dan Mekanika (ACK3AAB3) – BS1TK-48-REG-06
 
