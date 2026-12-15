@@ -24,13 +24,13 @@ Tugas Besar Sistem Kendali dan Mekanika (ACK3AAB3) – BS1TK-48-REG-06
 
 ## Isi Repositori
 - `PID_Motor_Kelompok10_v2.ino` – program final (PID diskrit, Ta = 0,1 s)
-- `data/` – log Serial Monitor hasil pengujian
+- Data uji (log Serial Monitor):
   - `openloop_duty_cycle.txt` – uji duty cycle 10–100 % (Subbab 3.2)
   - `openloop_pwm148_160.txt` – uji open-loop PWM 148 dan 160 (Subbab 3.3)
   - `v1.txt`, `v2.txt` – Variasi 1 (hanya P) dan Variasi 2 (Ki besar)
   - `v3_uji1.txt` … `v3_uji5.txt` – Variasi 3 (PID optimal), 5 kali repetisi
   - `gangguan.txt` – uji ketahanan gangguan (Subbab 3.5)
-- `matlab/` – script simulasi dan grafik laporan
+- Script MATLAB:
   - `simulasi_pid_motor_10bit.m` – Gambar 2.2
   - `grafik_openloop.m` – Gambar 3.4 dan 3.5
   - `gambar_3_6.m` – Gambar 3.6
