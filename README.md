@@ -5,7 +5,7 @@ Tugas Besar Sistem Kendali dan Mekanika (ACK3AAB3) – BS1TK-48-REG-06
 ## Anggota
 - Haykal Ihsan Raditya (101032430011) – Hardware & Wiring
 - Mahesa Aria Sadiwa (101032400233) – Firmware, PID & Pemodelan
-- Aprin Dilan Fadlah Kusuma (101032400120) – Pengujian & Analisis Data
+- Aprin Dilan Fadlah Kusuma (101032400120) – Pengujian & Analisis data
 
 ## Perangkat Keras
 - Arduino Uno (ATmega328P)
